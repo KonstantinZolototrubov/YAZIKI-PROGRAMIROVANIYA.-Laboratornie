@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Каталог Мебель",
+    "category": "каталоги",
+    "amount": 48,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Брошюра Весна",
+    "category": "брошюры",
+    "amount": 12,
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Визитки директора",
+    "category": "визитки",
+    "amount": 1,
+    "completed": true
+  }
+]
